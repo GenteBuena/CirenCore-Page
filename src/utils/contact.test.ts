@@ -3,8 +3,8 @@ import { createProjectMessage, createWhatsAppUrl } from "./contact";
 
 describe("contact utilities", () => {
   it("creates an encoded WhatsApp URL", () => {
-    const result = createWhatsAppUrl("+507 6000-0000", "Hola CRM Core");
-    expect(result).toBe("https://wa.me/50760000000?text=Hola%20CRM%20Core");
+    const result = createWhatsAppUrl("+507 6000-0000", "Hola CirenCore");
+    expect(result).toBe("https://wa.me/50760000000?text=Hola%20CirenCore");
   });
 
   it("uses the contact section while the number is a placeholder", () => {

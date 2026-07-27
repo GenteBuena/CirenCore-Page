@@ -15,7 +15,7 @@ export function createProjectMessage(data: {
   message: string;
 }) {
   return [
-    "Hola, conocí CRM Core a través de su página web.",
+    "Hola, conocí CirenCore a través de su página web.",
     `Soy ${data.name}${data.company ? ` de ${data.company}` : ""}.`,
     `Me interesa: ${data.service}.`,
     `Necesito conversar sobre: ${data.message}`,

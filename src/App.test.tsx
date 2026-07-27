@@ -3,7 +3,7 @@ import userEvent from "@testing-library/user-event";
 import { describe, expect, it } from "vitest";
 import App from "./App";
 
-describe("CRM Core landing page", () => {
+describe("CirenCore landing page", () => {
   it("opens and closes the mobile navigation", async () => {
     const user = userEvent.setup();
     render(<App />);

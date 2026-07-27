@@ -8,6 +8,6 @@
   <circle cx="1100" cy="570" r="310" fill="#22d3ee" opacity=".1"/>
   <path d="M115 192a104 104 0 1 0 0 151l-40-40a48 48 0 1 1 0-70z" fill="url(#ac)"/>
   <circle cx="116" cy="267" r="28" fill="#fff"/>
-  <text x="250" y="265" font-family="Arial, sans-serif" font-size="86" font-weight="700" fill="#fff">CRM Core</text>
+  <text x="250" y="265" font-family="Arial, sans-serif" font-size="86" font-weight="700" fill="#fff">CirenCore</text>
   <text x="250" y="345" font-family="Arial, sans-serif" font-size="35" fill="#b7c9e8">Tecnología que mueve tu negocio</text>
 </svg>

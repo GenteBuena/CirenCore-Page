@@ -56,12 +56,17 @@ const icons: Record<IconName, typeof Code2> = {
 
 function Logo() {
   return (
-    <a className="logo" href="#inicio" aria-label="CRM Core, ir al inicio">
-      <span className="logo-mark" aria-hidden="true">
-        <span />
-      </span>
+    <a className="logo" href="#inicio" aria-label="CirenCore, ir al inicio">
+      <img
+        className="logo-mark"
+        src="/cirencore-symbol.png"
+        alt=""
+        width="37"
+        height="37"
+        aria-hidden="true"
+      />
       <span className="logo-copy">
-        <strong>CRM Core</strong>
+        <strong>CirenCore</strong>
         <small>Business technology</small>
       </span>
     </a>
@@ -331,7 +336,7 @@ function Problems() {
           </div>
           <footer>
             <CheckCircle2 />
-            <p>CRM Core analiza el problema, diseña la solución y acompaña su implementación.</p>
+            <p>CirenCore analiza el problema, diseña la solución y acompaña su implementación.</p>
           </footer>
         </div>
       </div>
@@ -572,10 +577,10 @@ function About() {
         </div>
         <div className="about-copy reveal">
           <SectionHeading
-            eyebrow="Sobre CRM Core"
+            eyebrow="Sobre CirenCore"
             title="Una consultoría que entiende el panorama completo"
           />
-          <p>CRM Core ayuda a empresas y emprendedores a transformar procesos, productos e ideas en soluciones digitales funcionales, escalables y orientadas a resultados.</p>
+          <p>CirenCore ayuda a empresas y emprendedores a transformar procesos, productos e ideas en soluciones digitales funcionales, escalables y orientadas a resultados.</p>
           <p>Combinamos desarrollo de software, análisis de negocio, automatización, inteligencia artificial, gestión de producto y aseguramiento de calidad para ofrecer una visión integral de cada proyecto.</p>
           <div className="differences">
             {differences.map((item) => <span key={item}><CheckCircle2 /> {item}</span>)}
@@ -674,7 +679,7 @@ function Contact() {
       const response = await fetch(siteConfig.contact.formEndpoint, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, source: "crm-core-web" }),
+        body: JSON.stringify({ ...data, source: "cirencore-web" }),
       });
       if (!response.ok) throw new Error("Request failed");
       form.reset();
@@ -812,7 +817,7 @@ function Footer() {
         </div>
       </div>
       <div className="container footer-bottom">
-        <p>© {year} CRM Core. Todos los derechos reservados.</p>
+        <p>© {year} CirenCore. Todos los derechos reservados.</p>
         <div><a href="#contacto">Aviso de privacidad</a><a href="#contacto">Términos y condiciones</a></div>
       </div>
     </footer>

@@ -10,7 +10,7 @@ const env = import.meta.env;
 
 export const siteConfig = {
   company: {
-    name: "CRM Core",
+    name: "CirenCore",
     tagline: "Tecnología que mueve tu negocio",
     location: env.VITE_COMPANY_LOCATION || "[COMPANY_LOCATION]",
   },
@@ -21,7 +21,7 @@ export const siteConfig = {
     linkedin: env.VITE_LINKEDIN_URL || "[LINKEDIN_URL]",
     formEndpoint: env.VITE_CONTACT_ENDPOINT || "",
     whatsappMessage:
-      "Hola, conocí CRM Core a través de su página web y me gustaría conversar sobre una solución para mi empresa.",
+      "Hola, conocí CirenCore a través de su página web y me gustaría conversar sobre una solución para mi empresa.",
   },
   navigation: [
     { label: "Inicio", href: "#inicio" },
@@ -83,7 +83,7 @@ export const siteConfig = {
   ],
   faqs: [
     {
-      question: "¿Qué tipo de empresas pueden trabajar con CRM Core?",
+      question: "¿Qué tipo de empresas pueden trabajar con CirenCore?",
       answer:
         "Trabajamos con emprendedores, pymes, comercios y equipos de producto que necesitan organizar su operación, crear una solución digital o mejorar software existente. La recomendación se adapta a la etapa y capacidad de cada empresa.",
     },

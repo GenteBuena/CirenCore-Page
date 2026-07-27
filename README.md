@@ -1,6 +1,6 @@
-# CRM Core — Sitio corporativo
+# CirenCore — Sitio corporativo
 
-Landing page comercial de CRM Core construida con React, TypeScript y Vite. Incluye navegación responsiva, contenido comercial en español, servicios, soluciones por necesidad, proceso, resultados, casos de uso ilustrativos, FAQ, formulario validado y contacto por WhatsApp.
+Landing page comercial de CirenCore construida con React, TypeScript y Vite. Incluye navegación responsiva, contenido comercial en español, servicios, soluciones por necesidad, proceso, resultados, casos de uso ilustrativos, FAQ, formulario validado y contacto por WhatsApp.
 
 ## Ejecutar localmente
 
@@ -41,7 +41,7 @@ VITE_CONTACT_ENDPOINT=https://api.dominio.com/contact
 
 ## Conectar el formulario
 
-Si `VITE_CONTACT_ENDPOINT` está definido, el sitio envía una petición `POST` JSON con los campos del formulario y `source: "crm-core-web"`. El endpoint debe:
+Si `VITE_CONTACT_ENDPOINT` está definido, el sitio envía una petición `POST` JSON con los campos del formulario y `source: "cirencore-web"`. El endpoint debe:
 
 - aceptar `Content-Type: application/json`;
 - validar y sanear todos los campos en el servidor;
