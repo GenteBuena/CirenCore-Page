@@ -2283,6 +2283,10 @@ h3 {
 }
 
 @media (max-width: 900px) {
+  body.menu-open {
+    overflow: hidden;
+  }
+
   .section {
     padding: 88px 0;
   }
@@ -2293,8 +2297,11 @@ h3 {
     right: 20px;
     left: 20px;
     display: none;
+    max-height: calc(100dvh - 88px);
     align-items: stretch;
     padding: 14px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
     border: 1px solid #294261;
     border-radius: 15px;
     background: rgba(7, 23, 46, 0.98);
@@ -2307,6 +2314,9 @@ h3 {
   }
 
   .nav-links > a:not(.button) {
+    display: flex;
+    min-height: 44px;
+    align-items: center;
     padding: 12px 11px;
     border-radius: 8px;
   }
@@ -2474,6 +2484,13 @@ h3 {
     min-height: 68px;
   }
 
+  .nav-links {
+    top: 76px;
+    right: 14px;
+    left: 14px;
+    max-height: calc(100dvh - 90px);
+  }
+
   .logo-copy small {
     display: none;
   }
@@ -2497,6 +2514,10 @@ h3 {
 
   .hero-actions .button {
     width: 100%;
+  }
+
+  .button {
+    min-height: 52px;
   }
 
   .hero-proof {
@@ -2689,6 +2710,17 @@ h3 {
     padding: 24px 18px;
   }
 
+  .contact-form input,
+  .contact-form select,
+  .contact-form textarea {
+    font-size: 1rem;
+  }
+
+  .contact-form input,
+  .contact-form select {
+    min-height: 48px;
+  }
+
   .form-head {
     align-items: flex-start;
     flex-direction: column;
@@ -2711,9 +2743,40 @@ h3 {
     grid-column: 1 / -1;
   }
 
+  .footer-contact a,
+  .footer-contact p {
+    overflow-wrap: anywhere;
+  }
+
+  .socials a {
+    width: 44px;
+    height: 44px;
+  }
+
   .footer-bottom {
     align-items: flex-start;
     padding: 22px 0;
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-main {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-brand,
+  .footer-contact {
+    grid-column: auto;
+  }
+
+  .footer-main h3 {
+    margin-bottom: 16px;
+  }
+
+  .footer-bottom div {
+    align-items: flex-start;
     flex-direction: column;
     gap: 10px;
   }

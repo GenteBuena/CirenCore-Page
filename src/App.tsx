@@ -12,7 +12,6 @@ import {
   Gauge,
   Instagram,
   Layers3,
-  Linkedin,
   Mail,
   Menu,
   MessageCircle,
@@ -100,6 +99,11 @@ function Button({
 function Header() {
   const [open, setOpen] = useState(false);
   const menuId = useId();
+
+  useEffect(() => {
+    document.body.classList.toggle("menu-open", open);
+    return () => document.body.classList.remove("menu-open");
+  }, [open]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -658,20 +662,23 @@ function Contact() {
     setStatus({ kind: "loading", message: "Enviando tu solicitud…" });
 
     if (!siteConfig.contact.formEndpoint) {
-      const message = createProjectMessage({
-        name: data.name,
-        company: data.company,
-        service: data.service,
-        message: data.message,
-      });
-      const fallbackUrl = createWhatsAppUrl(siteConfig.contact.whatsapp, message);
+      const message = [
+        createProjectMessage({
+          name: data.name,
+          company: data.company,
+          service: data.service,
+          message: data.message,
+        }),
+        `Correo: ${data.email}`,
+        `Teléfono: ${data.phone}`,
+        `Presupuesto estimado: ${data.budget || "Prefiero conversarlo"}`,
+      ].join("\n");
+      const whatsappUrl = createWhatsAppUrl(siteConfig.contact.whatsapp, message);
       setStatus({
         kind: "fallback",
-        message: whatsappConfigured
-          ? "El canal directo está listo. Continúa por WhatsApp para enviarnos tu solicitud."
-          : "El formulario está validado, pero falta configurar VITE_CONTACT_ENDPOINT o VITE_WHATSAPP_NUMBER.",
+        message: "La solicitud está lista. Completa el envío en la ventana de WhatsApp que se abrió.",
       });
-      if (whatsappConfigured) window.open(fallbackUrl, "_blank", "noopener,noreferrer");
+      window.open(whatsappUrl, "_blank", "noopener,noreferrer");
       return;
     }
 
@@ -784,7 +791,6 @@ function Footer() {
   const year = new Date().getFullYear();
   const socialLinks = [
     { label: "Instagram", icon: Instagram, href: siteConfig.contact.instagram },
-    { label: "LinkedIn", icon: Linkedin, href: siteConfig.contact.linkedin },
     { label: "WhatsApp", icon: MessageCircle, href: createWhatsAppUrl(siteConfig.contact.whatsapp, siteConfig.contact.whatsappMessage) },
   ];
   return (
@@ -811,9 +817,7 @@ function Footer() {
         <div className="footer-contact">
           <h3>Contacto</h3>
           <a href={isConfigured(siteConfig.contact.email) ? `mailto:${siteConfig.contact.email}` : "#contacto"}><Mail /> {siteConfig.contact.email}</a>
-          <a href="#contacto"><MessageCircle /> {siteConfig.contact.whatsapp}</a>
           <p><CircleDot /> {siteConfig.company.location}</p>
-          <small>Datos editables en <code>src/config/site.ts</code> o variables de entorno.</small>
         </div>
       </div>
       <div className="container footer-bottom">

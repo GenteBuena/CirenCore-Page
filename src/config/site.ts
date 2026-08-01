@@ -12,12 +12,14 @@ export const siteConfig = {
   company: {
     name: "CirenCore",
     tagline: "Tecnología que mueve tu negocio",
-    location: env.VITE_COMPANY_LOCATION || "[COMPANY_LOCATION]",
+    location: env.VITE_COMPANY_LOCATION || "Panamá, Ciudad de Panamá",
   },
   contact: {
-    email: env.VITE_CONTACT_EMAIL || "[CONTACT_EMAIL]",
-    whatsapp: env.VITE_WHATSAPP_NUMBER || "[WHATSAPP_NUMBER]",
-    instagram: env.VITE_INSTAGRAM_URL || "[INSTAGRAM_URL]",
+    email: env.VITE_CONTACT_EMAIL || "kg.projects.team@gmail.com",
+    whatsapp: env.VITE_WHATSAPP_NUMBER || "50762277086",
+    instagram:
+      env.VITE_INSTAGRAM_URL ||
+      "https://www.instagram.com/cirencore/?utm_source=ig_web_button_share_sheet",
     linkedin: env.VITE_LINKEDIN_URL || "[LINKEDIN_URL]",
     formEndpoint: env.VITE_CONTACT_ENDPOINT || "",
     whatsappMessage:
