@@ -15,7 +15,7 @@ export const siteConfig = {
     location: env.VITE_COMPANY_LOCATION || "[COMPANY_LOCATION]",
   },
   contact: {
-    email: env.VITE_CONTACT_EMAIL || "[CONTACT_EMAIL]",
+    email: env.VITE_CONTACT_EMAIL || "cirencore.contact@gmail.com",
     whatsapp: env.VITE_WHATSAPP_NUMBER || "[WHATSAPP_NUMBER]",
     instagram: env.VITE_INSTAGRAM_URL || "[INSTAGRAM_URL]",
     linkedin: env.VITE_LINKEDIN_URL || "[LINKEDIN_URL]",

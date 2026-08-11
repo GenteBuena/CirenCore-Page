@@ -30,7 +30,7 @@ Los textos, servicios, preguntas frecuentes y datos base están centralizados en
 
 ```env
 VITE_WHATSAPP_NUMBER=50760000000
-VITE_CONTACT_EMAIL=hola@dominio.com
+VITE_CONTACT_EMAIL=cirencore.contact@gmail.com
 VITE_INSTAGRAM_URL=https://instagram.com/usuario
 VITE_LINKEDIN_URL=https://linkedin.com/company/empresa
 VITE_COMPANY_LOCATION=Panamá
