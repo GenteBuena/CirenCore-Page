@@ -1,17 +1,16 @@
 export type IconName =
-  | "code"
-  | "mobile"
-  | "workflow"
-  | "users"
-  | "blocks"
-  | "shield";
+  | "diagnose"
+  | "growth"
+  | "automate"
+  | "build"
+  | "optimize";
 
 const env = import.meta.env;
 
 export const siteConfig = {
   company: {
     name: "CirenCore",
-    tagline: "Tecnología que mueve tu negocio",
+    tagline: "Tecnología y crecimiento para negocios",
     location: env.VITE_COMPANY_LOCATION || "[COMPANY_LOCATION]",
   },
   contact: {
@@ -21,7 +20,7 @@ export const siteConfig = {
     linkedin: env.VITE_LINKEDIN_URL || "[LINKEDIN_URL]",
     formEndpoint: env.VITE_CONTACT_ENDPOINT || "",
     whatsappMessage:
-      "Hola, conocí CirenCore a través de su página web y me gustaría conversar sobre una solución para mi empresa.",
+      "Hola, conocí CirenCore a través de su página web y me gustaría solicitar un diagnóstico para identificar oportunidades de crecimiento y mejora en mi empresa.",
   },
   navigation: [
     { label: "Inicio", href: "#inicio" },
@@ -33,74 +32,66 @@ export const siteConfig = {
   ],
   services: [
     {
-      icon: "code" as IconName,
+      icon: "diagnose" as IconName,
       number: "01",
-      title: "Desarrollo web",
+      title: "CirenCore Diagnose",
       description:
-        "Creamos sitios, plataformas y sistemas internos que conectan la experiencia del usuario con los objetivos del negocio.",
-      benefits: ["Diseño UX responsivo", "Rendimiento y seguridad", "Integraciones y escalabilidad"],
+        "Auditamos el exterior y el interior del negocio para detectar dónde se pierden clientes, tiempo o dinero y priorizar las oportunidades con mayor impacto.",
+      benefits: ["Auditoría digital 360°", "Mapa de oportunidades", "Roadmap priorizado por impacto y ROI"],
     },
     {
-      icon: "mobile" as IconName,
+      icon: "growth" as IconName,
       number: "02",
-      title: "Desarrollo móvil",
+      title: "CirenCore Growth",
       description:
-        "Diseñamos aplicaciones intuitivas para clientes, colaboradores y operaciones que necesitan funcionar desde cualquier lugar.",
-      benefits: ["Apps empresariales", "Reservas y pedidos", "Experiencia multiplataforma"],
+        "Diseñamos sistemas de adquisición y conversión que conectan presencia digital, campañas, ofertas, funnels y seguimiento comercial.",
+      benefits: ["Meta, Google y TikTok Ads", "SEO local, funnels y CRO", "Atribución y conversión de leads"],
     },
     {
-      icon: "workflow" as IconName,
+      icon: "automate" as IconName,
       number: "03",
-      title: "Automatización e IA",
+      title: "CirenCore Automate",
       description:
-        "Conectamos herramientas, datos y equipos para reducir tareas repetitivas y acelerar el flujo de información.",
-      benefits: ["Flujos automatizados", "Asistentes inteligentes", "APIs y reportes"],
+        "Conectamos canales, datos y equipos para responder más rápido, dar seguimiento y reducir trabajo manual mediante CRM, automatización e IA aplicada.",
+      benefits: ["CRM y seguimiento comercial", "Agentes y flujos de WhatsApp", "Integraciones, reportes y asistentes"],
     },
     {
-      icon: "users" as IconName,
+      icon: "build" as IconName,
       number: "04",
-      title: "CRM y clientes",
+      title: "CirenCore Build",
       description:
-        "Centralizamos contactos, oportunidades y seguimientos para que cada conversación tenga contexto y continuidad.",
-      benefits: ["Gestión comercial", "Automatización de mensajes", "Reportes e integraciones"],
+        "Construimos la infraestructura digital que el negocio realmente necesita: sitios, ecommerce, aplicaciones, plataformas y software a medida.",
+      benefits: ["Web y ecommerce", "Aplicaciones web y móviles", "Software, sistemas e integraciones"],
     },
     {
-      icon: "blocks" as IconName,
+      icon: "optimize" as IconName,
       number: "05",
-      title: "ERP y operaciones",
+      title: "CirenCore Optimize",
       description:
-        "Organizamos procesos de inventario, ventas, pedidos y administración en un sistema con mayor visibilidad.",
-      benefits: ["Datos centralizados", "Control operativo", "Decisiones con contexto"],
-    },
-    {
-      icon: "shield" as IconName,
-      number: "06",
-      title: "Quality Assurance",
-      description:
-        "Detectamos riesgos, errores y fricciones antes de que impacten al usuario o lleguen a producción.",
-      benefits: ["Pruebas funcionales y API", "Regresión y cross-browser", "Automatización y evidencia"],
+        "Medimos, mantenemos y mejoramos continuamente campañas, automatizaciones, software e infraestructura para que la inversión siga produciendo resultados.",
+      benefits: ["Métricas y dashboards", "Soporte, QA y mantenimiento", "Optimización continua y evolución"],
     },
   ],
   faqs: [
     {
       question: "¿Qué tipo de empresas pueden trabajar con CirenCore?",
       answer:
-        "Trabajamos con emprendedores, pymes, comercios y equipos de producto que necesitan organizar su operación, crear una solución digital o mejorar software existente. La recomendación se adapta a la etapa y capacidad de cada empresa.",
+        "Trabajamos principalmente con pymes y empresas en crecimiento que ya tienen una operación visible y pierden oportunidades por captación débil, seguimiento manual, procesos fragmentados o tecnología insuficiente. Atendemos salud privada, inmobiliarias, servicios profesionales, educación, fitness y bienestar, belleza, hospitalidad, automotriz, ecommerce, logística y otros negocios con un problema verificable y capacidad de implementación.",
     },
     {
-      question: "¿Pueden mejorar un sistema que ya existe?",
+      question: "¿Qué incluye el diagnóstico inicial?",
       answer:
-        "Sí. Primero evaluamos su arquitectura, experiencia, riesgos y objetivos. A partir de ese diagnóstico proponemos mejoras graduales, integraciones o una evolución controlada.",
+        "Revisamos la presencia digital, adquisición, conversión, reputación, competencia y experiencia del cliente; también exploramos ventas, atención, CRM, WhatsApp, tareas manuales, reportes, software y datos. Luego priorizamos las oportunidades por impacto, viabilidad y retorno potencial.",
     },
     {
-      question: "¿Desarrollan soluciones desde cero?",
+      question: "¿Tengo que contratar todos los servicios?",
       answer:
-        "Sí. Podemos acompañar desde la definición del problema y el diseño UX/UI hasta el desarrollo, las pruebas, la implementación y la mejora continua.",
+        "No. El diagnóstico determina la combinación necesaria. Un negocio puede requerir Growth y Automate; otro, Diagnose, Build y Optimize. No recomendamos tecnología, campañas o desarrollo si todavía no resuelven el problema prioritario.",
     },
     {
-      question: "¿Trabajan con CRM y ERP?",
+      question: "¿Pueden mejorar o construir sistemas?",
       answer:
-        "Sí. Analizamos el proceso, ayudamos a elegir o adaptar la solución adecuada e integramos los datos y herramientas necesarias para evitar duplicidad de trabajo.",
+        "Sí. Podemos mejorar herramientas existentes o construir webs, ecommerce, aplicaciones, plataformas, CRM, integraciones y software a medida. El alcance se define a partir del resultado de negocio, no de una tecnología predeterminada.",
     },
     {
       question: "¿Qué procesos se pueden automatizar?",
@@ -108,9 +99,9 @@ export const siteConfig = {
         "Seguimientos comerciales, captura y clasificación de datos, reportes, notificaciones, cotizaciones, reservas, pedidos y tareas administrativas, entre otros. La viabilidad depende del proceso y sus reglas.",
     },
     {
-      question: "¿Realizan pruebas de aplicaciones existentes?",
+      question: "¿Cómo utilizan inteligencia artificial?",
       answer:
-        "Sí. Ejecutamos pruebas funcionales, responsivas, cross-browser, de API y regresión; documentamos hallazgos con evidencia y podemos crear una estrategia de automatización.",
+        "La IA es una tecnología habilitadora, no una promesa vacía. La aplicamos cuando mejora una tarea concreta: clasificación, atención, seguimiento, análisis, generación de reportes, asistencia operativa o procesamiento de información.",
     },
     {
       question: "¿Cómo se determina el precio de un proyecto?",
@@ -125,7 +116,7 @@ export const siteConfig = {
     {
       question: "¿Ofrecen soporte después de la entrega?",
       answer:
-        "Podemos incluir estabilización, soporte, monitoreo y evolución continua según las necesidades del proyecto y el acuerdo de servicio.",
+        "Sí. CirenCore Optimize puede incluir estabilización, soporte, QA, monitoreo, campañas, mantenimiento, reportes, optimización de conversiones, infraestructura y evolución continua.",
     },
     {
       question: "¿Puedo solicitar primero un diagnóstico?",
@@ -136,13 +127,11 @@ export const siteConfig = {
 } as const;
 
 export const serviceOptions = [
-  "Desarrollo web",
-  "Desarrollo móvil",
-  "Automatización",
-  "Inteligencia artificial",
-  "CRM",
-  "ERP",
-  "Quality Assurance",
-  "Consultoría tecnológica",
+  "CirenCore Diagnose — Auditoría y roadmap",
+  "CirenCore Growth — Marketing y conversión",
+  "CirenCore Automate — CRM, automatización e IA",
+  "CirenCore Build — Web, apps y software",
+  "CirenCore Optimize — Soporte y mejora continua",
+  "Necesito una recomendación",
   "Otro",
 ];

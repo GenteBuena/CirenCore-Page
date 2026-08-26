@@ -1,0 +1,16 @@
+interface:
+  display_name: "CirenCore Email Follow-up"
+  short_description: "Seguimiento persuasivo y trazable de clínicas"
+  default_prompt: "Usa $cirencore-clinic-email-follow-up para revisar Gmail, enviar el siguiente seguimiento elegible y actualizar la base maestra."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "gmail"
+      description: "Gmail conectado para comprobar hilos, respuestas y rebotes, y enviar seguimientos autorizados"
+    - type: "mcp"
+      value: "google-drive"
+      description: "Google Drive y Sheets conectados para leer y actualizar la base maestra"
+
+policy:
+  allow_implicit_invocation: true

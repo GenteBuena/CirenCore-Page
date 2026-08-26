@@ -46,12 +46,11 @@ import {
 } from "./utils/contact";
 
 const icons: Record<IconName, typeof Code2> = {
-  code: Code2,
-  mobile: Smartphone,
-  workflow: Workflow,
-  users: Users,
-  blocks: Blocks,
-  shield: ShieldCheck,
+  diagnose: Search,
+  growth: TrendingUp,
+  automate: Workflow,
+  build: Code2,
+  optimize: Gauge,
 };
 
 function Logo() {
@@ -67,7 +66,7 @@ function Logo() {
       />
       <span className="logo-copy">
         <strong>CirenCore</strong>
-        <small>Business technology</small>
+        <small>Growth &amp; technology partner</small>
       </span>
     </a>
   );
@@ -238,16 +237,16 @@ function Hero() {
         <div className="hero-copy reveal">
           <div className="hero-badge">
             <span><Zap /></span>
-            Consultoría tecnológica orientada a resultados
+            Business Growth &amp; Technology Partner
           </div>
           <h1>
-            Tecnología que optimiza procesos y{" "}
-            <span>acelera el crecimiento</span> de tu empresa
+            Detectamos oportunidades y construimos sistemas para{" "}
+            <span>hacer crecer tu negocio</span>
           </h1>
           <p>
-            Desarrollamos soluciones web y móviles, automatizamos procesos,
-            implementamos inteligencia artificial y aseguramos la calidad de
-            tus productos digitales.
+            Analizamos dónde tu empresa pierde clientes, tiempo o dinero y
+            diseñamos la combinación adecuada de marketing, automatización,
+            inteligencia artificial y software para mejorar resultados.
           </p>
           <div className="hero-actions">
             <Button href="#contacto">
@@ -261,13 +260,13 @@ function Hero() {
             <div className="proof-icons" aria-hidden="true">
               <span><Code2 /></span><span><Workflow /></span><span><ShieldCheck /></span>
             </div>
-            <p><strong>Una visión integral</strong> para convertir desafíos operativos en soluciones claras.</p>
+            <p><strong>Problema → impacto → solución → inversión → ROI.</strong> La tecnología es el medio; el resultado es el producto.</p>
           </div>
         </div>
         <HeroVisual />
       </div>
       <div className="container trust-line">
-        {["Desarrollo", "Automatización", "Inteligencia Artificial", "CRM + ERP", "Quality Assurance"].map((item) => (
+        {["Diagnose", "Growth", "Automate", "Build", "Optimize"].map((item) => (
           <span key={item}><CircleDot /> {item}</span>
         ))}
       </div>
@@ -276,10 +275,10 @@ function Hero() {
 }
 
 const quickBenefits = [
-  { icon: Workflow, title: "Menos tareas manuales", text: "Recupera tiempo para el trabajo que sí necesita criterio." },
-  { icon: Gauge, title: "Mayor control operativo", text: "Procesos visibles, medibles y fáciles de supervisar." },
-  { icon: ShieldCheck, title: "Experiencias confiables", text: "Software validado antes de afectar a tus usuarios." },
-  { icon: TrendingUp, title: "Preparado para crecer", text: "Soluciones mantenibles que evolucionan con tu negocio." },
+  { icon: TrendingUp, title: "Más oportunidades", text: "Mejora adquisición, conversión y seguimiento comercial." },
+  { icon: Workflow, title: "Menos trabajo manual", text: "Recupera tiempo y reduce fricción entre equipos y herramientas." },
+  { icon: Gauge, title: "Mejor visibilidad", text: "Convierte datos dispersos en decisiones y próximos pasos claros." },
+  { icon: Layers3, title: "Capacidad para escalar", text: "Construye sistemas mantenibles que crecen con la operación." },
 ];
 
 function Benefits() {
@@ -298,14 +297,14 @@ function Benefits() {
 }
 
 const problems = [
-  "Información dispersa entre archivos, correos y chats",
-  "Procesos manuales que consumen demasiadas horas",
-  "Errores repetitivos y datos duplicados",
-  "Falta de seguimiento a clientes y oportunidades",
+  "Leads que llegan, pero no reciben seguimiento",
+  "Web, campañas o redes que no convierten",
+  "Respuestas lentas en WhatsApp y otros canales",
+  "Procesos manuales que consumen horas cada semana",
+  "Datos dispersos entre hojas, chats y herramientas",
   "Sistemas que no se comunican entre sí",
-  "Software que llega a producción con fallos",
-  "Experiencias digitales que no convierten",
-  "Operaciones que dependen de una sola persona",
+  "Reportes tardíos y decisiones sin visibilidad",
+  "Operaciones que no pueden crecer sin añadir más trabajo",
 ];
 
 function Problems() {
@@ -315,12 +314,12 @@ function Problems() {
         <div className="problem-copy reveal">
           <SectionHeading
             eyebrow="El punto de partida"
-            title="¿Tu empresa pierde tiempo en procesos que podrían optimizarse?"
-            text="Cuando la operación depende de pasos manuales y herramientas aisladas, crecer se vuelve más complejo de lo necesario."
+            title="¿Dónde está perdiendo oportunidades tu negocio?"
+            text="El problema puede estar en la captación, la conversión, la atención, los procesos o la tecnología. Lo importante es encontrar primero la causa con mayor impacto."
           />
           <div className="problem-callout">
             <Search />
-            <p><strong>Primero entendemos dónde está la fricción.</strong> Después diseñamos una solución viable para tu operación.</p>
+            <p><strong>No empezamos vendiendo una herramienta.</strong> Empezamos identificando qué frena los ingresos, eleva los costos o limita la capacidad de crecer.</p>
           </div>
         </div>
         <div className="problem-panel reveal">
@@ -336,7 +335,7 @@ function Problems() {
           </div>
           <footer>
             <CheckCircle2 />
-            <p>CirenCore analiza el problema, diseña la solución y acompaña su implementación.</p>
+            <p>CirenCore convierte los hallazgos en un mapa priorizado de oportunidades, soluciones e impacto esperado.</p>
           </footer>
         </div>
       </div>
@@ -351,8 +350,8 @@ function Services() {
         <div className="section-topline">
           <SectionHeading
             eyebrow="Capacidades conectadas"
-            title="Una solución completa, no piezas aisladas"
-            text="Combinamos estrategia, diseño, desarrollo, automatización y calidad para resolver el problema de principio a fin."
+            title="Cinco capacidades. Una sola estrategia de crecimiento."
+            text="El diagnóstico determina qué necesita el negocio. Combinamos únicamente las capacidades que ayudan a resolver el problema prioritario."
           />
           <Button href="#contacto" variant="secondary">
             Hablemos de tu proyecto <ArrowRight />
@@ -384,11 +383,11 @@ function Services() {
         <div className="qa-band reveal">
           <div className="qa-band-icon"><MonitorCheck /></div>
           <div>
-            <span className="eyebrow eyebrow-light">Quality Assurance integral</span>
-            <h3>La calidad no es una etapa final. Es parte del proceso.</h3>
-            <p>Pruebas funcionales, regresión, validación responsiva, cross-browser, API, evidencia y automatización durante el ciclo de desarrollo.</p>
+            <span className="eyebrow eyebrow-light">Calidad transversal</span>
+            <h3>Construimos para producir resultados, mantenerse y evolucionar.</h3>
+            <p>La estrategia, la medición, la seguridad, el Quality Assurance y la documentación acompañan cada implementación para reducir riesgo y sostener la mejora.</p>
           </div>
-          <Button href="#contacto" variant="light">Evaluar mi software <ArrowRight /></Button>
+          <Button href="#contacto" variant="light">Solicitar diagnóstico <ArrowRight /></Button>
         </div>
       </div>
     </section>
@@ -396,11 +395,11 @@ function Services() {
 }
 
 const needs = [
-  { icon: Target, label: "Crecimiento", title: "Necesito conseguir más clientes", text: "Web, landing pages, formularios, CRM, analítica y seguimiento automatizado.", accent: "blue" },
-  { icon: Layers3, label: "Operación", title: "Necesito organizar mi operación", text: "ERP, paneles internos, pedidos, citas, inventario e integración de sistemas.", accent: "cyan" },
-  { icon: Bot, label: "Eficiencia", title: "Necesito eliminar tareas repetitivas", text: "Flujos automatizados, IA, procesamiento de datos y conexión entre herramientas.", accent: "violet" },
-  { icon: Code2, label: "Producto", title: "Necesito desarrollar una plataforma", text: "Análisis, UX/UI, desarrollo web o móvil, QA y acompañamiento de producto.", accent: "green" },
-  { icon: ShieldCheck, label: "Calidad", title: "Necesito mejorar mi software", text: "Auditoría QA, pruebas manuales, automatización, reportes y plan de mejora.", accent: "orange" },
+  { icon: Target, label: "Adquisición", title: "Necesito generar más oportunidades", text: "Oferta, posicionamiento, campañas, SEO local, landing pages y medición de adquisición.", accent: "blue" },
+  { icon: Users, label: "Conversión", title: "Necesito convertir y dar seguimiento", text: "CRM, WhatsApp, calificación, routing, seguimiento comercial y reactivación.", accent: "cyan" },
+  { icon: Bot, label: "Eficiencia", title: "Necesito eliminar trabajo manual", text: "Flujos automatizados, agentes, IA aplicada, reportes e integración entre herramientas.", accent: "violet" },
+  { icon: Code2, label: "Infraestructura", title: "Necesito una web, app o sistema", text: "Estrategia, UX/UI, web, ecommerce, aplicaciones, software a medida, integraciones y QA.", accent: "green" },
+  { icon: Gauge, label: "Escalabilidad", title: "Necesito medir y mejorar continuamente", text: "Dashboards, soporte, campañas, mantenimiento, optimización de conversión y evolución del sistema.", accent: "orange" },
 ];
 
 function Needs() {
@@ -437,7 +436,7 @@ function Needs() {
             <h3>{needs[active].title}</h3>
             <p>{needs[active].text}</p>
             <div className="need-route">
-              <span>Diagnóstico</span><ArrowRight /><span>Solución</span><ArrowRight /><span>Implementación</span>
+              <span>Diagnóstico</span><ArrowRight /><span>Impacto</span><ArrowRight /><span>Solución</span>
             </div>
             <Button href="#contacto">Evaluar esta necesidad <ArrowRight /></Button>
           </div>
@@ -448,11 +447,11 @@ function Needs() {
 }
 
 const process = [
-  { number: "01", title: "Diagnóstico", text: "Entendemos el contexto, la fricción y el resultado que necesitas." },
-  { number: "02", title: "Definición", text: "Priorizamos necesidades, usuarios, alcance y criterios de éxito." },
-  { number: "03", title: "Diseño", text: "Convertimos el análisis en una experiencia y una solución técnica clara." },
-  { number: "04", title: "Implementación", text: "Construimos por etapas, comunicamos avances y validamos entregables." },
-  { number: "05", title: "Pruebas y evolución", text: "Verificamos la calidad, entregamos y acompañamos el siguiente ciclo." },
+  { number: "01", title: "Microauditoría", text: "Detectamos señales públicas y mostramos una oportunidad concreta para iniciar la conversación." },
+  { number: "02", title: "Diagnóstico 360°", text: "Entendemos marketing, ventas, atención, operación, tecnología y datos." },
+  { number: "03", title: "Opportunity Map", text: "Priorizamos problemas por impacto, viabilidad, inversión y retorno esperado." },
+  { number: "04", title: "Implementación", text: "Construimos la combinación adecuada de growth, automatización, IA y software." },
+  { number: "05", title: "Optimize", text: "Medimos, mantenemos y mejoramos para sostener resultados y escalar." },
 ];
 
 function Process() {
@@ -462,10 +461,10 @@ function Process() {
         <div className="process-head">
           <SectionHeading
             eyebrow="Cómo trabajamos"
-            title="Claridad antes de escribir la primera línea de código"
+            title="Diagnóstico, impacto y ROI antes de implementar"
           />
           <Quote />
-          <p>No comenzamos desarrollando. Primero entendemos el problema, los usuarios y el resultado que la empresa necesita.</p>
+          <p>No vendemos tecnología por defecto. Recomendamos lo que puede producir una mejora concreta y medible.</p>
         </div>
         <div className="process-track">
           <div className="track-line" aria-hidden="true" />
@@ -483,14 +482,14 @@ function Process() {
 }
 
 const outcomes = [
-  "Procesos más claros",
-  "Menor trabajo manual",
-  "Mejor seguimiento",
-  "Información centralizada",
-  "Menos errores operativos",
-  "Productos más confiables",
-  "Mayor capacidad de atención",
-  "Decisiones con mejor visibilidad",
+  "Más oportunidades calificadas",
+  "Mayor conversión y seguimiento",
+  "Menor costo operativo",
+  "Respuesta y atención más rápidas",
+  "Procesos y datos conectados",
+  "Sistemas más confiables",
+  "Mayor capacidad sin más fricción",
+  "Decisiones basadas en métricas",
 ];
 
 function Outcomes() {
@@ -499,8 +498,8 @@ function Outcomes() {
       <div className="container outcomes-grid">
         <div className="outcomes-copy reveal">
           <span className="eyebrow eyebrow-light"><TrendingUp /> Resultados que importan</span>
-          <h2>La tecnología debe hacer que el negocio funcione mejor</h2>
-          <p>Diseñamos cada solución para crear una mejora observable en la forma de operar, atender y decidir.</p>
+          <h2>La tecnología solo importa si mejora el negocio</h2>
+          <p>Medimos cada iniciativa por su capacidad de aumentar ingresos, reducir costos, recuperar tiempo o habilitar crecimiento.</p>
           <Button href="#contacto" variant="light">Descubrir oportunidades <ArrowRight /></Button>
         </div>
         <div className="outcome-list reveal">
@@ -514,10 +513,14 @@ function Outcomes() {
 }
 
 const useCases = [
-  { icon: Smartphone, category: "Barberías y salones", text: "Reservas, servicios, precios, WhatsApp y seguimiento de clientes.", tags: ["Web", "Reservas", "CRM"] },
-  { icon: Users, category: "Empresas de servicios", text: "Formularios, CRM, cotizaciones y seguimiento comercial automatizado.", tags: ["CRM", "Ventas", "Automatización"] },
-  { icon: Blocks, category: "Comercio electrónico", text: "Integraciones, pedidos, automatización y pruebas de calidad.", tags: ["E-commerce", "ERP", "QA"] },
-  { icon: Code2, category: "Equipos de software", text: "Requerimientos, pruebas, reportes de errores y automatización.", tags: ["Producto", "QA", "Testing"] },
+  { icon: Users, category: "Salud privada", text: "Captación, citas, no-show, seguimiento, reputación y coordinación entre sedes o especialidades.", tags: ["CRM", "Citas", "Automatización"] },
+  { icon: Layers3, category: "Inmobiliarias", text: "Portales, campañas, calificación de leads, asignación de asesores y seguimiento de oportunidades.", tags: ["Growth", "CRM", "Routing"] },
+  { icon: Target, category: "Servicios profesionales", text: "Posicionamiento, formularios, propuestas, pipeline, onboarding y reportes.", tags: ["SEO", "Ventas", "Procesos"] },
+  { icon: Smartphone, category: "Fitness, bienestar y belleza", text: "Reservas, membresías, WhatsApp, recordatorios, reactivación y campañas.", tags: ["Reservas", "CRM", "Growth"] },
+  { icon: Blocks, category: "Ecommerce y retail", text: "Adquisición, conversión, pedidos, integraciones, soporte y retención.", tags: ["Ecommerce", "CRO", "Automate"] },
+  { icon: Users, category: "Educación privada", text: "Captación, admisiones, seguimiento, pagos, comunicación y experiencia del estudiante.", tags: ["Funnels", "CRM", "Portal"] },
+  { icon: Gauge, category: "Hospitalidad y restaurantes", text: "Reservas, pedidos, reputación, campañas, fidelización y control operativo.", tags: ["Growth", "Reservas", "Datos"] },
+  { icon: Network, category: "Automotriz, logística e industria", text: "Cotizaciones, routing, mantenimiento, inventario, reportes y automatización interna.", tags: ["CRM", "Integraciones", "Software"] },
 ];
 
 function UseCases() {
@@ -525,9 +528,9 @@ function UseCases() {
     <section className="section use-cases">
       <div className="container">
         <SectionHeading
-          eyebrow="Soluciones que podemos implementar"
-          title="Tecnología aplicada a situaciones reales"
-          text="Ejemplos de cómo podemos combinar nuestras capacidades según el tipo de operación. No representan casos de clientes."
+          eyebrow="Verticales prioritarias"
+          title="Un modelo adaptable a distintos tipos de negocio"
+          text="No elegimos prospectos solo por su industria. Priorizamos empresas con una pérdida observable, capacidad de implementación y una oportunidad clara de retorno."
         />
         <div className="case-grid">
           {useCases.map(({ icon: Icon, category, text, tags }) => (
@@ -546,14 +549,14 @@ function UseCases() {
 }
 
 const differences = [
-  "Analizamos antes de desarrollar",
-  "Diseñamos para tu operación real",
-  "Unimos desarrollo, automatización y QA",
-  "Comunicamos avances con claridad",
-  "Entregables verificables",
-  "Soluciones mantenibles",
-  "Acompañamiento en la implementación",
-  "Foco en usuarios y negocio",
+  "Diagnóstico antes de recomendar",
+  "Problemas priorizados por impacto",
+  "Negocio + marketing + procesos + software",
+  "Prueba visual y evidencia concreta",
+  "Implementaciones medibles",
+  "Tecnología sin dependencia del hype",
+  "Ingresos recurrentes por optimización",
+  "Soluciones repetibles que evolucionan a SaaS",
 ];
 
 function About() {
@@ -572,16 +575,16 @@ function About() {
           </div>
           <div className="about-card">
             <small>Nuestra visión</small>
-            <strong>Negocio + Tecnología + Calidad</strong>
+            <strong>Negocio + Growth + Procesos + Tecnología</strong>
           </div>
         </div>
         <div className="about-copy reveal">
           <SectionHeading
             eyebrow="Sobre CirenCore"
-            title="Una consultoría que entiende el panorama completo"
+            title="El socio que entiende el negocio completo"
           />
-          <p>CirenCore ayuda a empresas y emprendedores a transformar procesos, productos e ideas en soluciones digitales funcionales, escalables y orientadas a resultados.</p>
-          <p>Combinamos desarrollo de software, análisis de negocio, automatización, inteligencia artificial, gestión de producto y aseguramiento de calidad para ofrecer una visión integral de cada proyecto.</p>
+          <p>Nuestra misión es diagnosticar cómo funciona un negocio, identificar dónde pierde oportunidades, tiempo o dinero y diseñar una estrategia de mejora con impacto económico verificable.</p>
+          <p>Nuestra visión es implementar esas mejoras mediante marketing, automatización, inteligencia artificial y software, convertir los problemas repetidos en soluciones productizadas y evolucionar progresivamente hacia plataformas verticales y SaaS.</p>
           <div className="differences">
             {differences.map((item) => <span key={item}><CheckCircle2 /> {item}</span>)}
           </div>
@@ -702,7 +705,7 @@ function Contact() {
           <div>
             <span className="eyebrow eyebrow-light"><MessageCircle /> Próximo paso</span>
             <h2>Conversemos sobre el próximo paso de tu empresa</h2>
-            <p>Cuéntanos qué proceso necesitas mejorar, qué producto quieres desarrollar o qué desafío tecnológico estás enfrentando.</p>
+            <p>Cuéntanos dónde sientes que se pierden clientes, tiempo o dinero. Revisaremos el contexto y te ayudaremos a priorizar la oportunidad correcta.</p>
           </div>
           <div className="banner-actions">
             <a className="button button-light" href="#formulario">Solicitar diagnóstico <ArrowRight /></a>
@@ -720,11 +723,11 @@ function Contact() {
           <div className="contact-copy reveal">
             <span className="eyebrow"><Mail /> Cuéntanos tu reto</span>
             <h2>Una buena solución comienza con una conversación clara.</h2>
-            <p>Evaluaremos tu situación y te orientaremos sobre una alternativa viable, sin compromisos universales de tiempo o costo.</p>
+            <p>Evaluaremos tu situación desde marketing, ventas, procesos y tecnología para proponerte un siguiente paso viable, no un paquete genérico.</p>
             <div className="contact-points">
               <div><span>01</span><p><strong>Describe el contexto</strong> No necesitas usar términos técnicos.</p></div>
-              <div><span>02</span><p><strong>Revisamos la necesidad</strong> Identificamos preguntas y oportunidades.</p></div>
-              <div><span>03</span><p><strong>Definimos el siguiente paso</strong> Te proponemos una ruta realista.</p></div>
+              <div><span>02</span><p><strong>Identificamos el impacto</strong> Priorizamos pérdidas, fricciones y oportunidades.</p></div>
+              <div><span>03</span><p><strong>Definimos la ruta</strong> Conectamos solución, inversión y resultado esperado.</p></div>
             </div>
             <div className="privacy-note"><ShieldCheck /><p>Usaremos tus datos únicamente para responder a esta solicitud.</p></div>
           </div>
@@ -792,7 +795,7 @@ function Footer() {
       <div className="container footer-main">
         <div className="footer-brand">
           <Logo />
-          <p>Transformamos procesos, ideas y desafíos empresariales en soluciones tecnológicas que permiten trabajar mejor y crecer con mayor control.</p>
+          <p>Detectamos oportunidades, optimizamos procesos y construimos sistemas digitales que ayudan a las empresas a vender más, operar mejor y escalar.</p>
           <div className="socials">
             {socialLinks.map(({ label, icon: Icon, href }) => (
               <a key={label} href={isConfigured(href) || href.startsWith("http") ? href : "#contacto"} aria-label={label}><Icon /></a>

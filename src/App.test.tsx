@@ -22,13 +22,13 @@ describe("CirenCore landing page", () => {
     render(<App />);
 
     const question = screen.getByRole("button", {
-      name: /02 ¿Pueden mejorar un sistema que ya existe\?/i,
+      name: /02 ¿Qué incluye el diagnóstico inicial\?/i,
     });
     await user.click(question);
 
     expect(question).toHaveAttribute("aria-expanded", "true");
     expect(
-      screen.getByText(/evaluamos su arquitectura, experiencia, riesgos/i),
+      screen.getByText(/presencia digital, adquisición, conversión/i),
     ).toBeVisible();
   });
 
@@ -42,7 +42,7 @@ describe("CirenCore landing page", () => {
     await user.type(screen.getByLabelText("Teléfono o WhatsApp *"), "60000000");
     await user.selectOptions(
       screen.getByLabelText("Servicio de interés *"),
-      "Automatización",
+      "CirenCore Automate — CRM, automatización e IA",
     );
     await user.type(
       screen.getByLabelText("¿Qué necesitas resolver? *"),

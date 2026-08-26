@@ -1,6 +1,8 @@
 # CirenCore — Sitio corporativo
 
-Landing page comercial de CirenCore construida con React, TypeScript y Vite. Incluye navegación responsiva, contenido comercial en español, servicios, soluciones por necesidad, proceso, resultados, casos de uso ilustrativos, FAQ, formulario validado y contacto por WhatsApp.
+Landing page comercial de CirenCore construida con React, TypeScript y Vite. Presenta a CirenCore como **Business Growth & Technology Partner** y organiza su oferta en Diagnose, Growth, Automate, Build y Optimize.
+
+La dirección estratégica, el ICP, las verticales prioritarias, el funnel comercial y el modelo de ingresos se mantienen en [`docs/CIRENCORE_STRATEGY.md`](docs/CIRENCORE_STRATEGY.md).
 
 ## Ejecutar localmente
 

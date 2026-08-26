@@ -1,0 +1,5 @@
+interface:
+  display_name: "CirenCore Business Prospector"
+  short_description: "Prospección multivertical basada en oportunidades"
+  default_prompt: "Usa $cirencore-business-prospector para investigar y priorizar nuevos prospectos empresariales para CirenCore."
+
