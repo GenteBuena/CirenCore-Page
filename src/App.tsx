@@ -244,13 +244,11 @@ function Hero() {
             Business Growth &amp; Technology Partner
           </div>
           <h1>
-            Detectamos oportunidades y construimos sistemas para{" "}
-            <span>hacer crecer tu negocio</span>
+            Convierte pérdidas en <span>crecimiento</span>
           </h1>
           <p>
-            Analizamos dónde tu empresa pierde clientes, tiempo o dinero y
-            diseñamos la combinación adecuada de marketing, automatización,
-            inteligencia artificial y software para mejorar resultados.
+            Detectamos dónde pierdes clientes, tiempo o dinero y construimos
+            la solución para recuperarlos.
           </p>
           <div className="hero-actions">
             <Button href="#contacto">
