@@ -2,6 +2,8 @@ import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
+  appType: "spa",
+  base: "./",
   plugins: [react()],
   root: ".",
   server: {
@@ -10,5 +12,7 @@ export default defineConfig({
   build: {
     target: "es2020",
     cssCodeSplit: true,
+    outDir: "dist",
+    emptyOutDir: true,
   },
 });

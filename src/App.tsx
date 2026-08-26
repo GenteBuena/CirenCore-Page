@@ -57,7 +57,7 @@ function Logo() {
     <a className="logo" href="#inicio" aria-label="CirenCore, ir al inicio">
       <img
         className="logo-mark"
-        src="/cirencore-symbol.png"
+        src={`${import.meta.env.BASE_URL}cirencore-symbol.png`}
         alt=""
         width="37"
         height="37"
