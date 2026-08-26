@@ -54,7 +54,7 @@ describe("CirenCore landing page", () => {
     await user.click(screen.getByRole("button", { name: /Enviar solicitud/i }));
 
     expect(
-      await screen.findByText(/falta configurar VITE_CONTACT_ENDPOINT/i),
+      await screen.findByText(/completa el envío en la ventana de WhatsApp/i),
     ).toBeVisible();
   });
 });

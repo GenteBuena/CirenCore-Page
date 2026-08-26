@@ -1,8 +1,19 @@
 import "@testing-library/jest-dom/vitest";
 import { cleanup } from "@testing-library/react";
-import { afterEach } from "vitest";
+import { afterEach, vi } from "vitest";
 
-afterEach(() => cleanup());
+const openMock = vi.fn();
+
+afterEach(() => {
+  cleanup();
+  openMock.mockClear();
+});
+
+Object.defineProperty(window, "open", {
+  writable: true,
+  configurable: true,
+  value: openMock,
+});
 
 class IntersectionObserverMock implements IntersectionObserver {
   readonly root = null;
